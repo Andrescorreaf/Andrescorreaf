@@ -41,7 +41,7 @@ He trabajado en entornos financieros críticos, liderando estrategias QA, automa
 ## 📌 Proyectos Destacados
 
 ### 🔹 QA Automation Framework – Playwright
-📂 [Ver repositorio](https://github.com/Andrescorreaf/TU-REPO)
+📂 [Ver repositorio](https://github.com/Andrescorreaf/automatizazion-conplaywrigth-pruebas-sqa)
 
 - Automatización de pruebas E2E
 - Validación de APIs
@@ -50,8 +50,8 @@ He trabajado en entornos financieros críticos, liderando estrategias QA, automa
 
 ---
 
-### 🔹 Performance Testing – k6
-📂 [Ver repositorio](https://github.com/Andrescorreaf/TU-REPO)
+### 🔹 Performance Testing – JMeter
+📂 [Ver repositorio](https://github.com/Andrescorreaf/Jmeterpractice)
 
 - Pruebas de carga hasta 1200 TPS
 - Simulación de escenarios reales
@@ -59,8 +59,8 @@ He trabajado en entornos financieros críticos, liderando estrategias QA, automa
 
 ---
 
-### 🔹 API Testing – Serenity BDD
-📂 [Ver repositorio](https://github.com/Andrescorreaf/TU-REPO)
+### 🔹 API Testing CI/CD – Karate
+📂 [Ver repositorio](https://github.com/Andrescorreaf/practice-ci-cd-with-karate-base)
 
 - Automatización de pruebas REST
 - Integración con Screenplay Pattern
