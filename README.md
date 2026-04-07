@@ -21,7 +21,7 @@ He trabajado en entornos financieros críticos, liderando estrategias QA, automa
 ## 🧠 Stack Tecnológico
 
 **Automation**
-- Playwright | Selenium | Cypress | Serenity BDD
+- Playwright | Selenium | Cypress | Serenity BDD | Appium | Botium
 
 **API Testing**
 - Postman | RestAssured | Karate
